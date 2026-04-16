@@ -1,0 +1,20 @@
+# WordPress
+*.log
+.DS_Store
+Thumbs.db
+
+# Node (if you ever add a build step)
+node_modules/
+package-lock.json
+
+# Composer
+vendor/
+composer.lock
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# Generated uploads (never commit downloaded fonts)
+uploads/
